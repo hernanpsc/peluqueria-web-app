@@ -1,3 +1,17 @@
+export type NavLink = {
+  href: string
+  label: string
+}
+
+export const navLinks: NavLink[] = [
+  { href: '#servicios', label: 'Servicios' },
+  { href: '#galeria', label: 'Galería' },
+  { href: '#transformaciones', label: 'Antes y Después' },
+  { href: '#nosotros', label: 'Nosotros' },
+  { href: '#faq', label: 'FAQ' },
+  { href: '#ubicacion', label: 'Ubicación' },
+]
+
 export type Service = {
   name: string
   description: string
@@ -237,7 +251,7 @@ export const faqs: Faq[] = [
       'Según el tipo de cabello, un alisado de keratina puede durar entre 3 y 5 meses. Te asesoramos sobre el cuidado para prolongar el resultado.',
   },
   {
-    question: '¿Dónde están ubicados?',
+    question: '¿D��nde están ubicados?',
     answer:
       'Estamos en Av. Santa Fe 2480, Recoleta, CABA. Contamos con fácil acceso en transporte público y estacionamiento cercano.',
   },
